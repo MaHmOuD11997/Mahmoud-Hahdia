@@ -83,7 +83,7 @@ high-quality software solutions.
 
 ## 📫 Connect With Me
 
-- LinkedIn: linkedin.com/in/mahmoud-hadiha-a9757110a
+- LinkedIn: https://www.linkedin.com/in/mahmoud-hadiha-a9757110a/
 - GitHub: https://github.com/MaHmOuD11997
 - Email: MAhmoudhadiha@gmail.com
 
